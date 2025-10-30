@@ -1,0 +1,115 @@
+/* Fichier: style.css (Version Moderne) */
+
+:root {
+    --primary-color: #004d40; /* Vert forêt */
+    --secondary-color: #00897b; /* Turquoise */
+    --accent-color: #ff9800; /* Orange (pour les call-to-action/highlights) */
+    --text-color: #333;
+    --background-light: #f9f9f9;
+}
+
+/* Général et Typographie */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: var(--background-light);
+    color: var(--text-color);
+}
+
+/* En-tête (Header) */
+header {
+    background: var(--primary-color);
+    color: white;
+    padding: 1.5em 0;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8em;
+    font-weight: 300;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* Assure la flexibilité sur petits écrans */
+}
+
+nav ul li {
+    margin: 5px 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 4px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+nav ul li a:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* Contenu Principal */
+main {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+h2, h3 {
+    color: var(--primary-color);
+    text-align: left;
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 3px solid var(--secondary-color);
+    margin-bottom: 25px;
+}
+
+/* Mise en page en grille (Grid/Flexbox) */
+.grid-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1 1 300px; /* Flexibilité pour 3 colonnes sur grands écrans */
+    background: var(--background-light);
+    padding: 20px;
+    border-radius: 6px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h4 {
+    color: var(--secondary-color);
+    margin-top: 0;
+}
+
+/* Pied de Page (Footer) */
+footer {
+    background: #2c3e50; /* Couleur sombre */
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 40px;
+}

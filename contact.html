@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - JSS</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Styles pour le formulaire de contact */
+        .contact-form {
+            background: var(--background-light);
+            padding: 20px;
+            border-radius: 6px;
+        }
+        .contact-form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .contact-form input[type="text"],
+        .contact-form input[type="email"],
+        .contact-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box; /* Inclut le padding et border dans la largeur */
+        }
+        .contact-form textarea {
+            resize: vertical;
+        }
+        .contact-form button {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background-color 0.3s;
+        }
+        .contact-form button:hover {
+            background-color: var(--secondary-color);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>JEUNES SOYEZ SAGES <br> (JSS) ASBL</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="qui_sommes_nous.html">Qui Sommes-Nous ?</a></li>
+                <li><a href="missions_actions.html">Nos Missions & Actions</a></li>
+                <li><a href="equipe_gouvernance.html">L'Équipe</a></li>
+                <li><a href="adhesion_soutien.html">Adhérer / Soutenir</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Contactez l'ASBL JEUNES SOYEZ SAGES</h2>
+
+        <div class="grid-container" style="gap: 40px;">
+            <section style="flex: 1 1 350px;">
+                <h3>Coordonnées de l'ASBL</h3>
+                
+                <h4>Siège Social (Article 2)</h4>
+                <p>
+                    📍 **Adresse :** <br>
+                    Avenue Konda Konda N°34, GB, <br>
+                    Commune de Ngaliema, Kinshasa, <br>
+                    République Démocratique du Congo
+                </p>
+
+                <h4>Nous Joindre</h4>
+                <p>
+                    📞 **Téléphone :** [Insérer Numéro de Téléphone] <br>
+                    📧 **Email Général :** contact@[votredomaine].org <br>
+                    📧 **Partenariats :** coordination@[votredomaine].org
+                </p>
+                
+                <h4>Réseaux Sociaux</h4>
+                <p>
+                    Suivez nos actualités et nos événements sur : <br>
+                    [Lien Facebook] | [Lien Twitter] | [Lien YouTube]
+                </p>
+            </section>
+
+            <section style="flex: 2 1 450px;">
+                <h3>Envoyez-Nous un Message</h3>
+                <form class="contact-form" action="[Lien vers votre script de traitement de formulaire]" method="POST">
+                    <label for="name">Nom Complet :</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Adresse Email :</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="subject">Objet :</label>
+                    <input type="text" id="subject" name="subject" required>
+
+                    <label for="message">Votre Message :</label>
+                    <textarea id="message" name="message" rows="6" required></textarea>
+
+                    <button type="submit">Envoyer le Message</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 JEUNES SOYEZ SAGES (JSS) ASBL. | Kinshasa, RDC.</p>
+    </footer>
+</body>
+</html>
